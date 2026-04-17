@@ -24,9 +24,11 @@ Scan History = Keeps a list of all transformation results in the session
 Association: Represents a weak relationship between two objects. Both objects can exist independently.
 - Main
 - OOODriver
+
 Aggregation: Represents a has-a relationship where one object contains another object but both have independent lifecycles.
 - OScanner
 - TransformationEngine
+
 Composition: Stronger form of aggregation. “part-of” relationship with dependent lifecycles.
 - ComboCatalogue
 - MedalRepository

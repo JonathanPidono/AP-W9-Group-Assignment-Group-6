@@ -16,9 +16,9 @@ Run: ./gradlew build
 2. Medal Ejection = Eject a medal from any slot to swap it
 3. Transformation Scan = Tilt the Driver and scan medals to detect combos 
 4. Full Combo Detection = Detects all 8 official combos with a chant output 
-5. Invalid Form Detection = Output when medals don't match any named combo, less than 3 medals have been inserted, or the same type of medals is inserted for example the user inputs Taka, 6. Lion, Tora which counts as 2 HEAD, and 1 ARMS. 
-7. Scanning Charge = Detected when the same loadout is scanned twice in a row 
-8. Scan History = Keeps a list of all transformation results in the session
+5. Invalid Form Detection = Output when medals don't match any named combo, less than 3 medals have been inserted, or the same type of medals is inserted for example the user inputs Taka, Lion, Tora which counts as 2 HEAD, and 1 ARMS. 
+6. Scanning Charge = Detected when the same loadout is scanned twice in a row 
+7. Scan History = Keeps a list of all transformation results in the session
 
 # Object Relationship:
 Association: Represents a weak relationship between two objects. Both objects can exist independently.
